@@ -9,10 +9,11 @@
 ### jQuery
 
 ```javascript
-<script>  
+<script>
     console.log($('#gender').val());  
+
     $("#gender").on('change', function (e) {  
         console.log(this.value);`  
-    });  
+    });
 </script> 
 ``` 
