@@ -1,4 +1,7 @@
-### HTML
+
+If you want to get a selected value from a **Option** just use the value key word of the **Select** control
+
+## HTML
 ```html
 <select class="form-control" id="gender">    
     <option value="M">Male</option>  
@@ -6,7 +9,7 @@
 </select>
 ```
 		
-### jQuery
+## jQuery
 
 ```javascript
 <script>
